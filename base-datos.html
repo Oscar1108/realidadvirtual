@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base de datos - Aula Inmersiva 360</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+    <h1>Opiniones registradas</h1>
+    <ul>
+      <li><a href="index.html">Volver al sitio</a></li>
+      <li><a href="index.html#formulario">Agregar nueva opinión</a></li>
+    </ul>
+  </nav>
+
+  <!-- Base de Datos -->
+  <section id="base-datos" class="db-section">
+    <div class="db-container">
+      <div class="db-header">
+        <h2>Base de datos de comentarios</h2>
+        <p>Aquí se muestran las opiniones guardadas desde el formulario del sitio web.</p>
+        <div class="db-stats">
+          <span class="stat-badge">
+            Total de registros: <strong id="totalComentarios">0</strong>
+          </span>
+        </div>
+      </div>
+      
+      <div class="table-container">
+        <table class="tabla-comentarios">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Grado / Sección</th>
+              <th>Comentario</th>
+              <th>Fecha</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaComentarios">
+            <!-- Comentarios dinámicos -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Aula Inmersiva 360 | Registro de opiniones sobre Realidad Virtual en la educación</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

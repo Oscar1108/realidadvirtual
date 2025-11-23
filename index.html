@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula Inmersiva 360</title>
+
+  <!-- Fuente Google (opcional, pero da otro look) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+    <h1>Aula Virtual 360</h1>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#por-que">¿Por qué usar VR?</a></li>
+      <li><a href="#experiencias">Experiencias</a></li>
+      <li><a href="#pros-contras">Pros y Contras</a></li>
+      <li><a href="#formulario">Tu opinión</a></li>
+      <li><a href="base-datos.html" class="btn-db-nav">Base de datos</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner tipo slider -->
+  <section id="inicio" class="slider">
+    <div class="slides">
+      <!-- Cambia estas imágenes por otras distintas a las del primer trabajo -->
+      <img src="img/cv2.jpg" alt="Estudiantes en aula virtual 1">
+      <img src="img/3.jpg" alt="Estudiantes en aula virtual 2">
+      <img src="img/ft.jpg" alt="Laboratorio con realidad virtual">
+      <img src="img/xd.jpg" alt="Experimento científico en VR">
+      <img src="img/2.webp" alt="Recorrido histórico en 360°">
+    </div>
+    <div class="slider-text">
+      <h2>Aprende dentro de un mundo virtual</h2>
+      <p>Transforma la clase tradicional en una experiencia inmersiva y memorable.</p>
+    </div>
+  </section>
+
+  <!-- Sección: ¿Por qué usar VR? -->
+  <section id="por-que" class="contenido">
+    <div class="contenedor">
+      <h2>¿Por qué incorporar Realidad Virtual en el aula?</h2>
+      <p>
+        La realidad virtual permite que el estudiante deje de ser un simple espectador y se convierta
+        en protagonista de su propio aprendizaje. A través de entornos simulados, puede observar,
+        explorar y manipular objetos o escenarios que, en la vida real, serían difíciles o imposibles de visitar.
+      </p>
+      <p>
+        Un docente que usa VR no solo explica conceptos: los muestra en acción. 
+        De esta forma se favorece la comprensión de temas abstractos, se despierta la curiosidad
+        y se incrementa el nivel de participación de todo el grupo.
+      </p>
+      <img src="img/vr_docente.jpg" alt="Docente guiando una sesión con VR">
+    </div>
+  </section>
+
+  <!-- Sección: Experiencias -->
+  <section id="experiencias" class="contenido">
+    <div class="contenedor">
+      <h2>Experiencias de aprendizaje con Realidad Virtual</h2>
+      <p>
+        Las actividades con VR van desde recorridos guiados por museos y ciudades del mundo,
+        hasta simulaciones de experimentos científicos, prácticas de laboratorio o exploraciones del espacio.
+        Cada experiencia se adapta al nivel del estudiante y al contenido de la asignatura.
+      </p>
+      <p>
+        Al vivir el contenido en primera persona, el estudiante relaciona mejor la teoría con la práctica.
+        Esto se traduce en una mayor retención de la información, mejor comprensión de los procesos
+        y un aprendizaje mucho más significativo.
+      </p>
+      <p>
+        Además, estas experiencias pueden repetirse las veces que sea necesario, permitiendo
+        corregir errores sin riesgos reales y favoreciendo el aprendizaje autónomo.
+      </p>
+      <img src="img/vr_experiencia.jpg" alt="Experiencia inmersiva en realidad virtual">
+    </div>
+  </section>
+
+  <!-- Pros y Contras -->
+  <section id="pros-contras" class="comparacion">
+    <div class="ventajas">
+      <h2>Aspectos positivos</h2>
+      <ul>
+        <li>Incrementa la motivación y la atención del alumnado.</li>
+        <li>Permite recrear lugares, épocas y situaciones complejas.</li>
+        <li>Facilita el aprendizaje práctico en un espacio controlado.</li>
+        <li>Favorece la experimentación sin poner en riesgo a nadie.</li>
+        <li>Aporta variedad y dinamismo a las clases tradicionales.</li>
+      </ul>
+    </div>
+    <div class="desventajas">
+      <h2>Retos y limitaciones</h2>
+      <ul>
+        <li>La adquisición de equipos puede requerir una inversión importante.</li>
+        <li>Se necesitan docentes capacitados para sacar el máximo provecho.</li>
+        <li>Si se usa sin planificación, puede distraer del objetivo de la clase.</li>
+        <li>No todas las instituciones cuentan con la infraestructura adecuada.</li>
+        <li>En algunas personas puede causar cansancio visual o mareos.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Formulario -->
+  <section id="formulario" class="form-container">
+    <h2>Cuéntanos tu opinión</h2>
+    <p>Comparte cómo imaginas el uso de la realidad virtual dentro de tu centro educativo.</p>
+    <form id="contactForm">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" required />
+
+      <label for="grado">Grado o sección:</label>
+      <input type="text" id="grado" required />
+
+      <label for="comentario">¿Cómo te gustaría utilizar la Realidad Virtual en tus clases?</label>
+      <textarea id="comentario" rows="4" required></textarea>
+
+      <button type="submit">Enviar comentario</button>
+      <p id="mensaje"></p>
+    </form>
+    
+    <div class="form-actions">
+      <a href="base-datos.html" class="btn-ver-db">
+        Ver comentarios registrados
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Aula Virtual  | Proyecto académico de Realidad Virtual aplicada a la educación</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
